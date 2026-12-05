@@ -4,16 +4,25 @@ import { AiOutlinePlus, AiOutlineMinus } from 'react-icons/ai';
 const workExperiences = [
   {
     id: 1,
+    company: 'Government of Ontario',
+    role: 'DevOps Engineer Intern',
+    date: 'May 2026 - Present',
+    details: [
+      'Resolved build and release failures across 15+ Azure DevOps CI/CD pipelines by debugging PowerShell scripts and configuration issues, reducing pipeline runtime by 35% and keeping release schedules on track',
+      'Built Jira automations and REST API integrations to route production changes, assign cross-team subtasks, and advance parent requests once all subtasks are complete, saving 2+ hours of manual coordination weekly',
+      'Led twice-weekly change-management meetings with 60+ stakeholders, coordinating 10+ server change requests each week to prevent deployment conflicts and keep releases on schedule',
+      'Automated Azure DevOps pipeline triggers from Jira work item transitions, eliminating 3+ hours of manual monitoring per week and speeding up team deployments',
+    ],
+  },
+  {
+    id: 2,
     company: 'Academathon',
-    role: 'Lead Software Engineer',
+    role: 'Chief Technology Officer',
     date: 'Jan 2025 - Present',
     details: [
-      'Led the development of a full-stack online tutoring platform, utilizing ReactJS for the frontend, PostgreSQL for the database, and a Spring Boot backend',
-      'Launched a full-stack tutoring platform for 50+ users, utilizing React and Spring Boot to architect RESTful APIsthat handle concurrent requests and reduce onboarding time by 40%',
-      'Implemented Stripe payments, reducing average checkout time from 10 seconds to 3 seconds (70% reduction) by streamlining payment flows and consolidating transactions using Stripe API and React Frontend',
-      'Increased upload throughput by 60% by architecting a secure AWS S3 pipeline with server-side encryption for user data offloading',
-      'Developed and maintained scalable architecture using Spring Boot and ReactJS',
-      'Enhanced cloud storage scalability and reduced monthly overhead by 30% by architecting AWS S3 automated data retention policies, ensuring cost-effective management of growing user datasets',
+      'Built a full-stack tutoring platform with 200+ users, using React, Spring Boot, and PostgreSQL; delivered tutor discovery, lesson booking, and role-based dashboards across three pricing tiers ($25–$35)',
+      'Integrated Stripe payments using server-side PaymentIntents and webhooks for payment confirmation, refunds, and transaction emails',
+      'Designed AWS S3 storage for profile photos, course content, and message attachments; used presigned URLs and lifecycle policies to reduce storage costs and file-handling bottlenecks',
     ],
   },
   // Add more work experiences here

@@ -8,12 +8,15 @@ const languages = [
   { label: 'C#', years: 4, colorClass: 'bg-gray-600' },
   { label: 'Python', years: 5, colorClass: 'bg-yellow-400' },
   { label: 'Javascript', years: 4, colorClass: 'bg-pink-500' },
+  { label: 'TypeScript', years: 1, colorClass: 'bg-blue-600' },
+  { label: 'SQL', years: 2, colorClass: 'bg-cyan-600' },
   { label: 'HTML/CSS/JS', years: 4, colorClass: 'bg-green-400' },
   { label: 'C', years: 1.5, colorClass: 'bg-black' },
 ];
 
 const frameworks = [
   { label: 'React', years: 3, colorClass: 'bg-blue-500' },
+  { label: 'React Native', years: 0.5, colorClass: 'bg-sky-400' },
   { label: 'Tailwind CSS', years: 2, colorClass: 'bg-teal-400' },
   { label: 'Node.js', years: 2, colorClass: 'bg-green-600' },
   { label: 'Spring Boot', years: 1.5, colorClass: 'bg-green-700' },
@@ -23,6 +26,10 @@ const frameworks = [
 
 const tools = [
   { label: 'AWS', years: 1, colorClass: 'bg-yellow-600' },
+  { label: 'Azure DevOps', years: 0.5, colorClass: 'bg-blue-500' },
+  { label: 'Google Cloud', years: 0.5, colorClass: 'bg-red-500' },
+  { label: 'Firebase', years: 0.5, colorClass: 'bg-amber-500' },
+  { label: 'Jira', years: 0.5, colorClass: 'bg-indigo-500' },
   { label: 'GitHub', years: 5, colorClass: 'bg-purple-600' },
   { label: 'Docker', years: 2, colorClass: 'bg-blue-700' },
   { label: 'VS Code', years: 4, colorClass: 'bg-yellow-300' },

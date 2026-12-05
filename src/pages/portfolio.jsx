@@ -2,8 +2,22 @@ import ProjectCard from '../components/projectcard';
 import plMatchPredictorImg from '../assets/Premier-League-symbol.png';
 import aiCodeReviewerImg from '../assets/AICodeReviewer-page.jpg';
 import genUIDesignerImg from '../assets/GenUIDesigner-page.webp';
+import gainzImg from '../assets/Gainz-cover.svg';
+import deadVaultImg from '../assets/DeadVault-cover.svg';
 
 const projects = [
+  {
+    title: 'Gainz',
+    tech: 'React Native, Expo, TypeScript, Next.js, Python',
+    image: gainzImg,
+    href: 'https://gainz-api.vercel.app/',
+  },
+  {
+    title: 'DeadVault',
+    tech: 'Next.js, TypeScript, Firebase Auth, Google Cloud',
+    image: deadVaultImg,
+    href: 'https://github.com/ryan-tng/DeadVault',
+  },
   {
     title: 'PL Match Predictor',
     tech: 'DJango,Python, scikit-learn, Pandas',
